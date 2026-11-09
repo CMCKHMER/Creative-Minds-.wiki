@@ -1,0 +1,40 @@
+### # Creative Minds Wiki==
+
+Welcome to the Creative Minds Wiki for the Creative Minds Network project.
+
+## Overview
+This wiki is a central place for project notes, documentation, onboarding information, and shared knowledge across the Creative Minds ecosystem.
+
+## Project Purpose
+Creative Minds is focused on building a digital community and learning platform that connects ideas, creativity, and knowledge-sharing in a clear and engaging experience.
+
+## Key Goals
+- Document project vision and direction![alt](url)
+- Centralize important project knowledge
+- Support collaboration and onboarding
+- Track updates, features, and important decisions
+
+## Project Resources
+- Repository: https://github.com/CMCKHMER/Creative-Minds-
+- Website: https://cmckhmer.github.io/Creative-Minds-/
+
+## Getting Started
+1. Review the main repository and project files.
+2. Explore the website and current content structure.
+3. Use this wiki to capture notes, research, design ideas, and contributor guidance.
+4. Add new pages for features, workflows, and technical documentation as the project grows.
+
+## Suggested Wiki Pages
+- Getting Started
+- Project Overview
+- Design Notes
+- Content Strategy
+- Contributor Guide
+- Technical Notes
+- Roadmap
+
+## Notes
+This wiki is meant to grow over time with the project. New pages can be added as the team expands the platform and documentation.
+
+---
+Created for the Creative Minds project.
